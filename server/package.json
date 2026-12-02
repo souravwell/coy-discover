@@ -1,0 +1,28 @@
+
+{
+  "name": "coy-discover-server",
+  "version": "1.0.0",
+  "description": "Backend API for Coy Discover application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "coy",
+    "discover",
+    "react",
+    "express"
+  ],
+  "author": "Sourav",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
